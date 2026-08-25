@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPT8790 Radio | Online Radio</title>
+<style>
+:root{--bg:#020a2a;--blue:#12a8ff;--pink:#ff1493;--white:#fff;--muted:#b8c9e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:Arial,sans-serif;background:radial-gradient(circle at 72% 18%,#0c55bd,transparent 28%),radial-gradient(circle at 20% 48%,#082f7c,transparent 35%),linear-gradient(135deg,#01051a,#03194b 55%,#020718);min-height:100vh}
+a{text-decoration:none;color:inherit}.container{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#01051aee;backdrop-filter:blur(12px);border-bottom:1px solid #12a8ff44}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px}.logo{width:55px;height:55px;border:2px solid var(--blue);border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;font-size:12px;box-shadow:0 0 20px #12a8ff66}.brand b{font-size:24px}.brand b span{color:var(--pink)}.brand small{display:block;color:var(--blue);letter-spacing:5px;font-weight:bold}
+nav{display:flex;gap:22px;font-weight:bold;font-size:14px}nav a:hover{color:var(--pink)}.social{display:flex;gap:8px}.social a{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#1267bd;font-weight:bold}.social a:nth-child(2){background:#d52a78}.social a:nth-child(3){background:#e6212b}.social a:nth-child(4){background:#18a957}
+.hero{padding:55px 0 25px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.live{display:inline-block;background:linear-gradient(90deg,#ff008c,#ff24aa);padding:8px 15px;border-radius:8px;font-weight:900;margin-bottom:15px}.hero h1{font-size:clamp(55px,8vw,105px);line-height:.9;margin:0;letter-spacing:-4px}.hero h1 span{color:var(--pink)}.subtitle{font-size:23px;letter-spacing:8px;color:var(--blue);margin:15px 0}.tagline{font-size:21px;font-style:italic}.features{display:flex;gap:28px;flex-wrap:wrap;margin:25px 0}.feature{color:var(--muted)}.feature strong{display:block;color:white}.btns{display:flex;gap:15px;flex-wrap:wrap}.btn{padding:15px 28px;border-radius:8px;border:1px solid var(--blue);font-weight:900;cursor:pointer;display:inline-block}.primary{background:linear-gradient(90deg,#ff008c,#ff24aa);border:0}.secondary{background:transparent}
+.mic{height:390px;border-radius:35px;border:1px solid #12a8ff66;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 50% 30%,#159eff77,transparent 35%),#06163899;box-shadow:inset 0 0 80px #0758b555}.mic:before{content:"🎙️";font-size:210px;filter:drop-shadow(0 0 25px #12a8ff)}.onair{position:absolute;right:22px;top:25px;color:#ff58b9;border:3px solid var(--pink);border-radius:12px;padding:10px 16px;font-size:28px;font-weight:900;box-shadow:0 0 25px #ff149388}
+.player{margin:18px 0;padding:16px 20px;border:1px solid #12a8ff88;border-radius:16px;background:#03133be8;display:flex;align-items:center;gap:17px}.play{width:54px;height:54px;border-radius:50%;border:2px solid var(--pink);background:#ff149333;color:white;font-size:20px;cursor:pointer}.status{flex:1}.status b{display:block}.status small{color:#ff58b9}.bars{height:32px;flex:1;background:repeating-linear-gradient(90deg,#12a8ff 0 4px,transparent 4px 9px);opacity:.7}input[type=range]{accent-color:var(--pink)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:15px auto 50px}.card{background:#041844c7;border:1px solid #12a8ff66;border-radius:16px;padding:23px;box-shadow:0 15px 45px #0005}.card h2{margin-top:0}.song{background:#061d50;border-radius:12px;padding:17px;display:flex;gap:14px;align-items:center}.disc{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle,#111 0 4px,#333 5px 7px);font-size:24px}.check{display:block;margin:12px 0}.check:before{content:"✓";color:var(--blue);font-weight:bold;margin-right:10px}
+footer{border-top:1px solid #12a8ff44;background:#01061b;padding:32px 0}.footergrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:25px}.footergrid h3{color:var(--blue)}.footergrid p,.footergrid a{color:var(--muted);display:block;margin:8px 0}.copy{text-align:center;border-top:1px solid #fff2;margin-top:25px;padding-top:18px;color:#91a6cc}.whatsapp{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#19c463;font-size:26px;z-index:20;box-shadow:0 0 25px #19c46399}
+@media(max-width:900px){nav{display:none}.grid{grid-template-columns:1fr}.mic{height:260px}.cards{grid-template-columns:1fr}.footergrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.brand b{font-size:19px}.logo{width:45px;height:45px}.hero h1{font-size:55px;letter-spacing:-2px}.subtitle{font-size:18px}.tagline{font-size:17px}.player{flex-wrap:wrap}.bars{flex-basis:100%}.footergrid{grid-template-columns:1fr}.btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><div class="logo">MPT<br>8790</div><div><b>MPT<span>8790</span></b><small>RADIO</small></div></a>
+<nav><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#schedule">SCHEDULE</a><a href="#request">REQUEST</a><a href="#contact">CONTACT</a></nav>
+<div class="social"><a href="#">f</a><a href="#">◎</a><a href="#">▶</a><a href="https://wa.me/?text=Listen%20to%20MPT8790%20Radio">◔</a></div>
+</div></header>
+
+<main id="home"><section class="hero"><div class="container grid">
+<div><span class="live">● LIVE NOW</span><h1>MPT<span>8790</span></h1><div class="subtitle">ONLINE RADIO</div><p class="tagline">Your Station. Your Music. Your Vibes.</p>
+<div class="features"><div class="feature">🎧 <strong>24/7</strong>Live Radio</div><div class="feature">📡 <strong>High Quality</strong>Streaming</div><div class="feature">🌐 <strong>Listen From</strong>Anywhere</div></div>
+<div class="btns"><a class="btn primary" href="#listen">▶ LISTEN LIVE</a><button class="btn secondary" onclick="shareRadio()">↗ SHARE RADIO</button></div></div>
+<div class="mic"><div class="onair">ON AIR</div></div>
+</div></section>
+
+<section class="container" id="listen"><div class="player"><button class="play" id="playBtn" onclick="toggleRadio()">▶</button><div class="status"><b>MPT8790 Radio</b><small id="state">● PRESS PLAY TO LISTEN</small></div><div class="bars"></div><span>🔊</span><input id="volume" type="range" min="0" max="1" step=".01" value=".8"></div>
+<audio id="radio" preload="none"><source src="https://mpt.volticast.net/mpt" type="audio/mpeg"></audio></section>
+
+<section class="container cards">
+<div class="card"><h2>🎵 NOW <span style="color:#ff1493">PLAYING</span></h2><div class="song"><div class="disc">♫</div><div><b>Good Vibes Only</b><p style="color:#b8c9e8">MPT8790 Radio</p><span class="live" style="padding:5px 10px;margin:0">LIVE</span></div></div><a class="btn secondary" style="display:block;text-align:center;margin-top:15px" href="#request">♫ REQUEST A SONG</a></div>
+<div class="card" id="about"><h2>📻 ABOUT <span style="color:#ff1493">MPT8790</span></h2><p>MPT8790 is your online radio station bringing non-stop entertainment, latest hits, timeless classics and real connection.</p><p style="color:#ff58b9;font-weight:bold;font-style:italic">Stay Tuned. Stay Connected.</p></div>
+<div class="card"><h2>★ WHY <span style="color:#ff1493">LISTEN TO US?</span></h2><span class="check">Crystal Clear Sound</span><span class="check">24/7 Non-Stop Music</span><span class="check">Latest Hits & Classics</span><span class="check">Connect With Us Easily</span><span class="check">Listener Friendly</span></div>
+</section>
+
+<section class="container card" id="schedule"><h2>📅 SCHEDULE</h2><p>Edit this section with your daily programmes and RJ shows.</p></section>
+<section class="container card" id="request" style="margin-top:16px"><h2>🎤 SONG REQUEST</h2><p>Add your request form or WhatsApp number here.</p><a class="btn primary" href="https://wa.me/?text=Song%20request%20for%20MPT8790">REQUEST ON WHATSAPP</a></section>
+</main>
+
+<footer id="contact"><div class="container footergrid"><div><h2>MPT<span style="color:#ff1493">8790</span> <span style="color:#12a8ff">RADIO</span></h2><p>Your Station. Your Music. Your Vibes.</p></div><div><h3>QUICK LINKS</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#schedule">Schedule</a><a href="#request">Song Request</a></div><div><h3>CONNECT WITH US</h3><p>Facebook • Instagram • YouTube</p><a href="https://wa.me/?text=Hello%20MPT8790">💬 Join WhatsApp</a></div><div><h3>CONTACT US</h3><p>📞 Add your phone number</p><p>✉️ Add your email</p><p>🌐 Online Radio • 24/7</p></div></div><div class="container copy">© 2026 MPT8790 Radio. All Rights Reserved. | Made with ♥ for our listeners.</div></footer>
+<a class="whatsapp" href="https://wa.me/?text=Listen%20Live%20to%20MPT8790%20Radio">◔</a>
+<script>
+const audio=document.getElementById('radio'),btn=document.getElementById('playBtn'),state=document.getElementById('state'),vol=document.getElementById('volume');
+audio.volume=.8;vol.oninput=()=>audio.volume=vol.value;
+function toggleRadio(){if(audio.paused){audio.play().then(()=>{btn.textContent='❚❚';state.textContent='● LIVE NOW'}).catch(()=>alert('The radio stream could not start. Check the stream URL or browser support.'))}else{audio.pause();btn.textContent='▶';state.textContent='● PAUSED'}}
+audio.onplaying=()=>{btn.textContent='❚❚';state.textContent='● LIVE NOW'};audio.onpause=()=>{btn.textContent='▶';state.textContent='● PAUSED'};
+function shareRadio(){if(navigator.share){navigator.share({title:'MPT8790 Radio',text:'Listen Live to MPT8790 Radio',url:location.href})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>alert('Website link copied!'))}}
+</script>
+</body></html>
